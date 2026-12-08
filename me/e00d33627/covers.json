@@ -1,0 +1,1441 @@
+[
+ {
+  "id": "ct00d336_t01",
+  "name": "03_연말정산 · 1장",
+  "bg": "bg/ct00d336_t01.jpg",
+  "w": 1080,
+  "h": 1440,
+  "layers": [
+   {
+    "text": "@we_receipt_",
+    "font": "BMDOHYEON.ttf",
+    "size": 32,
+    "color": "#8A93A0",
+    "stroke": 0,
+    "x": 540,
+    "y": 214,
+    "lh": 1.2,
+    "role": "at",
+    "eid": "t01_e01",
+    "o": {
+     "text": "@we_receipt_",
+     "font": "BMDOHYEON.ttf",
+     "size": 32,
+     "color": "#8A93A0",
+     "x": 540,
+     "y": 214,
+     "runs": []
+    }
+   },
+   {
+    "text": "맞벌이 부부",
+    "font": "BMDOHYEON.ttf",
+    "size": 162,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 540,
+    "y": 351,
+    "lh": 1.12,
+    "role": "tl",
+    "eid": "t01_e02",
+    "o": {
+     "text": "맞벌이 부부",
+     "font": "BMDOHYEON.ttf",
+     "size": 162,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 351,
+     "runs": []
+    }
+   },
+   {
+    "text": "12월 31일 전",
+    "font": "BMDOHYEON.ttf",
+    "size": 149,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 540,
+    "y": 531,
+    "lh": 1.12,
+    "role": "tl",
+    "eid": "t01_e03",
+    "o": {
+     "text": "12월 31일 전",
+     "font": "BMDOHYEON.ttf",
+     "size": 149,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 531,
+     "runs": []
+    }
+   },
+   {
+    "text": "5가지만",
+    "font": "BMDOHYEON.ttf",
+    "size": 170,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 540,
+    "y": 715,
+    "lh": 1.12,
+    "role": "tl",
+    "eid": "t01_e04",
+    "runs": [
+     {
+      "s": 0,
+      "e": 3,
+      "st": {
+       "color": "#D9497A"
+      }
+     }
+    ],
+    "o": {
+     "text": "5가지만",
+     "font": "BMDOHYEON.ttf",
+     "size": 170,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 715,
+     "runs": [
+      {
+       "s": 0,
+       "e": 3,
+       "st": {
+        "color": "#D9497A"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "text": "맞벌이 연말정산",
+    "font": "BMDOHYEON.ttf",
+    "size": 36,
+    "color": "#8A93A0",
+    "stroke": 0,
+    "x": 540,
+    "y": 858,
+    "lh": 1.2,
+    "role": "series",
+    "eid": "t01_e05",
+    "o": {
+     "text": "맞벌이 연말정산",
+     "font": "BMDOHYEON.ttf",
+     "size": 36,
+     "color": "#8A93A0",
+     "x": 540,
+     "y": 858,
+     "runs": []
+    }
+   }
+  ],
+  "acct": "결영이네_카드툰",
+  "ep": "품질시험/결영이네_카드툰/편/03_연말정산",
+  "kind": "카드툰",
+  "세트": ""
+ },
+ {
+  "id": "ct00d336_t02",
+  "name": "03_연말정산 · 2장",
+  "bg": "bg/ct00d336_t02.jpg",
+  "w": 1080,
+  "h": 1440,
+  "layers": [
+   {
+    "text": "연말정산은 1월?",
+    "font": "BMDOHYEON.ttf",
+    "size": 92,
+    "color": "#2B3441",
+    "stroke": 14,
+    "x": 540,
+    "y": 246,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t02_e01",
+    "strokeColor": "#FFFFFF",
+    "o": {
+     "text": "연말정산은 1월?",
+     "font": "BMDOHYEON.ttf",
+     "size": 92,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 246,
+     "runs": []
+    }
+   },
+   {
+    "text": "혜택은 12월 31일까지",
+    "font": "BMDOHYEON.ttf",
+    "size": 92,
+    "color": "#2B3441",
+    "stroke": 14,
+    "x": 540,
+    "y": 351,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t02_e02",
+    "strokeColor": "#FFFFFF",
+    "runs": [
+     {
+      "s": 4,
+      "e": 11,
+      "st": {
+       "color": "#D9497A"
+      }
+     }
+    ],
+    "o": {
+     "text": "혜택은 12월 31일까지",
+     "font": "BMDOHYEON.ttf",
+     "size": 92,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 351,
+     "runs": [
+      {
+       "s": 4,
+       "e": 11,
+       "st": {
+        "color": "#D9497A"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "text": "남은 기간에 챙길 5가지, 하나씩 볼게요",
+    "font": "BMDOHYEON.ttf",
+    "size": 44,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 540,
+    "y": 476,
+    "lh": 1.36,
+    "role": "box",
+    "eid": "t02_e03",
+    "box": true,
+    "bc": "#FFF8D6",
+    "bk": "#2B3441",
+    "bw": 4,
+    "br": 0,
+    "o": {
+     "text": "남은 기간에 챙길 5가지, 하나씩 볼게요",
+     "font": "BMDOHYEON.ttf",
+     "size": 44,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 476,
+     "runs": []
+    }
+   }
+  ],
+  "acct": "결영이네_카드툰",
+  "ep": "품질시험/결영이네_카드툰/편/03_연말정산",
+  "kind": "카드툰",
+  "세트": ""
+ },
+ {
+  "id": "ct00d336_t03",
+  "name": "03_연말정산 · 3장",
+  "bg": "bg/ct00d336_t03.jpg",
+  "w": 1080,
+  "h": 1440,
+  "layers": [
+   {
+    "text": "연봉 × 0.25 넘었으면",
+    "font": "BMDOHYEON.ttf",
+    "size": 92,
+    "color": "#2B3441",
+    "stroke": 14,
+    "x": 540,
+    "y": 246,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t03_e01",
+    "strokeColor": "#FFFFFF",
+    "o": {
+     "text": "연봉 × 0.25 넘었으면",
+     "font": "BMDOHYEON.ttf",
+     "size": 92,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 246,
+     "runs": []
+    }
+   },
+   {
+    "text": "남은 기간 체크카드",
+    "font": "BMDOHYEON.ttf",
+    "size": 92,
+    "color": "#2B3441",
+    "stroke": 14,
+    "x": 540,
+    "y": 351,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t03_e02",
+    "strokeColor": "#FFFFFF",
+    "runs": [
+     {
+      "s": 6,
+      "e": 10,
+      "st": {
+       "color": "#D9497A"
+      }
+     }
+    ],
+    "o": {
+     "text": "남은 기간 체크카드",
+     "font": "BMDOHYEON.ttf",
+     "size": 92,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 351,
+     "runs": [
+      {
+       "s": 6,
+       "e": 10,
+       "st": {
+        "color": "#D9497A"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "text": "신용카드 15%",
+    "font": "BMDOHYEON.ttf",
+    "size": 40,
+    "color": "#D9497A",
+    "stroke": 0,
+    "x": 371,
+    "y": 1120,
+    "lh": 1.2,
+    "role": "pill",
+    "eid": "t03_e03",
+    "box": true,
+    "bc": "#FFFFFF",
+    "bk": "#D9497A",
+    "bw": 5,
+    "br": 60,
+    "o": {
+     "text": "신용카드 15%",
+     "font": "BMDOHYEON.ttf",
+     "size": 40,
+     "color": "#D9497A",
+     "x": 371,
+     "y": 1120,
+     "runs": []
+    }
+   },
+   {
+    "text": "체크카드 30%",
+    "font": "BMDOHYEON.ttf",
+    "size": 40,
+    "color": "#D9497A",
+    "stroke": 0,
+    "x": 704,
+    "y": 1120,
+    "lh": 1.2,
+    "role": "pill",
+    "eid": "t03_e04",
+    "box": true,
+    "bc": "#FFFFFF",
+    "bk": "#D9497A",
+    "bw": 5,
+    "br": 60,
+    "o": {
+     "text": "체크카드 30%",
+     "font": "BMDOHYEON.ttf",
+     "size": 40,
+     "color": "#D9497A",
+     "x": 704,
+     "y": 1120,
+     "runs": []
+    }
+   },
+   {
+    "text": "현금영수증 30%",
+    "font": "BMDOHYEON.ttf",
+    "size": 40,
+    "color": "#D9497A",
+    "stroke": 0,
+    "x": 540,
+    "y": 1209,
+    "lh": 1.2,
+    "role": "pill",
+    "eid": "t03_e05",
+    "box": true,
+    "bc": "#FFFFFF",
+    "bk": "#D9497A",
+    "bw": 5,
+    "br": 60,
+    "o": {
+     "text": "현금영수증 30%",
+     "font": "BMDOHYEON.ttf",
+     "size": 40,
+     "color": "#D9497A",
+     "x": 540,
+     "y": 1209,
+     "runs": []
+    }
+   }
+  ],
+  "acct": "결영이네_카드툰",
+  "ep": "품질시험/결영이네_카드툰/편/03_연말정산",
+  "kind": "카드툰",
+  "세트": ""
+ },
+ {
+  "id": "ct00d336_t04",
+  "name": "03_연말정산 · 4장",
+  "bg": "bg/ct00d336_t04.jpg",
+  "w": 1080,
+  "h": 1440,
+  "layers": [
+   {
+    "text": "연봉 따라",
+    "font": "BMDOHYEON.ttf",
+    "size": 57,
+    "color": "#2B3441",
+    "stroke": 13,
+    "x": 540,
+    "y": 299,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t04_e01",
+    "strokeColor": "#FFFFFF",
+    "o": {
+     "text": "연봉 따라",
+     "font": "BMDOHYEON.ttf",
+     "size": 57,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 299,
+     "runs": []
+    }
+   },
+   {
+    "text": "누구 쪽에 넣을까",
+    "font": "BMDOHYEON.ttf",
+    "size": 57,
+    "color": "#2B3441",
+    "stroke": 13,
+    "x": 540,
+    "y": 392,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t04_e02",
+    "strokeColor": "#FFFFFF",
+    "runs": [
+     {
+      "s": 0,
+      "e": 4,
+      "st": {
+       "color": "#D9497A"
+      }
+     }
+    ],
+    "o": {
+     "text": "누구 쪽에 넣을까",
+     "font": "BMDOHYEON.ttf",
+     "size": 57,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 392,
+     "runs": [
+      {
+       "s": 0,
+       "e": 4,
+       "st": {
+        "color": "#D9497A"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "text": "병원비",
+    "font": "BMDOHYEON.ttf",
+    "size": 45,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 383,
+    "y": 508,
+    "lh": 1.2,
+    "role": "h3",
+    "eid": "t04_e03",
+    "o": {
+     "text": "병원비",
+     "font": "BMDOHYEON.ttf",
+     "size": 45,
+     "color": "#2B3441",
+     "x": 383,
+     "y": 508,
+     "runs": []
+    }
+   },
+   {
+    "text": "연봉 낮은 쪽",
+    "font": "BMDOHYEON.ttf",
+    "size": 36,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 383,
+    "y": 569,
+    "lh": 1.35,
+    "role": "p",
+    "eid": "t04_e04",
+    "o": {
+     "text": "연봉 낮은 쪽",
+     "font": "BMDOHYEON.ttf",
+     "size": 36,
+     "color": "#2B3441",
+     "x": 383,
+     "y": 569,
+     "runs": []
+    }
+   },
+   {
+    "text": "연봉 × 0.03 넘어야 시작",
+    "font": "BMDOHYEON.ttf",
+    "size": 36,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 383,
+    "y": 651,
+    "lh": 1.35,
+    "role": "p",
+    "eid": "t04_e05",
+    "o": {
+     "text": "연봉 × 0.03 넘어야 시작",
+     "font": "BMDOHYEON.ttf",
+     "size": 36,
+     "color": "#2B3441",
+     "x": 383,
+     "y": 651,
+     "runs": []
+    }
+   },
+   {
+    "text": "아이·부모님 공제",
+    "font": "BMDOHYEON.ttf",
+    "size": 45,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 695,
+    "y": 537,
+    "lh": 1.2,
+    "role": "h3",
+    "eid": "t04_e06",
+    "o": {
+     "text": "아이·부모님 공제",
+     "font": "BMDOHYEON.ttf",
+     "size": 45,
+     "color": "#2B3441",
+     "x": 695,
+     "y": 537,
+     "runs": []
+    }
+   },
+   {
+    "text": "연봉 많은 쪽",
+    "font": "BMDOHYEON.ttf",
+    "size": 36,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 695,
+    "y": 626,
+    "lh": 1.35,
+    "role": "p",
+    "eid": "t04_e07",
+    "o": {
+     "text": "연봉 많은 쪽",
+     "font": "BMDOHYEON.ttf",
+     "size": 36,
+     "color": "#2B3441",
+     "x": 695,
+     "y": 626,
+     "runs": []
+    }
+   },
+   {
+    "text": "부양가족은 반대로",
+    "font": "BMDOHYEON.ttf",
+    "size": 36,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 695,
+    "y": 708,
+    "lh": 1.35,
+    "role": "p",
+    "eid": "t04_e08",
+    "o": {
+     "text": "부양가족은 반대로",
+     "font": "BMDOHYEON.ttf",
+     "size": 36,
+     "color": "#2B3441",
+     "x": 695,
+     "y": 708,
+     "runs": []
+    }
+   }
+  ],
+  "acct": "결영이네_카드툰",
+  "ep": "품질시험/결영이네_카드툰/편/03_연말정산",
+  "kind": "카드툰",
+  "세트": ""
+ },
+ {
+  "id": "ct00d336_t05",
+  "name": "03_연말정산 · 5장",
+  "bg": "bg/ct00d336_t05.jpg",
+  "w": 1080,
+  "h": 1440,
+  "layers": [
+   {
+    "text": "올해 혼인신고 했다면",
+    "font": "BMDOHYEON.ttf",
+    "size": 92,
+    "color": "#2B3441",
+    "stroke": 14,
+    "x": 540,
+    "y": 246,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t05_e01",
+    "strokeColor": "#FFFFFF",
+    "o": {
+     "text": "올해 혼인신고 했다면",
+     "font": "BMDOHYEON.ttf",
+     "size": 92,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 246,
+     "runs": []
+    }
+   },
+   {
+    "text": "부부 최대 100만 원",
+    "font": "BMDOHYEON.ttf",
+    "size": 92,
+    "color": "#2B3441",
+    "stroke": 14,
+    "x": 540,
+    "y": 351,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t05_e02",
+    "strokeColor": "#FFFFFF",
+    "runs": [
+     {
+      "s": 6,
+      "e": 12,
+      "st": {
+       "color": "#D9497A"
+      }
+     }
+    ],
+    "o": {
+     "text": "부부 최대 100만 원",
+     "font": "BMDOHYEON.ttf",
+     "size": 92,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 351,
+     "runs": [
+      {
+       "s": 6,
+       "e": 12,
+       "st": {
+        "color": "#D9497A"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "text": "2024~2026년 신고",
+    "font": "BMDOHYEON.ttf",
+    "size": 40,
+    "color": "#D9497A",
+    "stroke": 0,
+    "x": 373,
+    "y": 1120,
+    "lh": 1.2,
+    "role": "pill",
+    "eid": "t05_e03",
+    "box": true,
+    "bc": "#FFFFFF",
+    "bk": "#D9497A",
+    "bw": 5,
+    "br": 60,
+    "o": {
+     "text": "2024~2026년 신고",
+     "font": "BMDOHYEON.ttf",
+     "size": 40,
+     "color": "#D9497A",
+     "x": 373,
+     "y": 1120,
+     "runs": []
+    }
+   },
+   {
+    "text": "1인당 50만 원",
+    "font": "BMDOHYEON.ttf",
+    "size": 40,
+    "color": "#D9497A",
+    "stroke": 0,
+    "x": 764,
+    "y": 1120,
+    "lh": 1.2,
+    "role": "pill",
+    "eid": "t05_e04",
+    "box": true,
+    "bc": "#FFFFFF",
+    "bk": "#D9497A",
+    "bw": 5,
+    "br": 60,
+    "o": {
+     "text": "1인당 50만 원",
+     "font": "BMDOHYEON.ttf",
+     "size": 40,
+     "color": "#D9497A",
+     "x": 764,
+     "y": 1120,
+     "runs": []
+    }
+   },
+   {
+    "text": "혼인신고일 기준",
+    "font": "BMDOHYEON.ttf",
+    "size": 40,
+    "color": "#D9497A",
+    "stroke": 0,
+    "x": 540,
+    "y": 1209,
+    "lh": 1.2,
+    "role": "pill",
+    "eid": "t05_e05",
+    "box": true,
+    "bc": "#FFFFFF",
+    "bk": "#D9497A",
+    "bw": 5,
+    "br": 60,
+    "o": {
+     "text": "혼인신고일 기준",
+     "font": "BMDOHYEON.ttf",
+     "size": 40,
+     "color": "#D9497A",
+     "x": 540,
+     "y": 1209,
+     "runs": []
+    }
+   }
+  ],
+  "acct": "결영이네_카드툰",
+  "ep": "품질시험/결영이네_카드툰/편/03_연말정산",
+  "kind": "카드툰",
+  "세트": ""
+ },
+ {
+  "id": "ct00d336_t06",
+  "name": "03_연말정산 · 6장",
+  "bg": "bg/ct00d336_t06.jpg",
+  "w": 1080,
+  "h": 1440,
+  "layers": [
+   {
+    "text": "자녀 있으면",
+    "font": "BMDOHYEON.ttf",
+    "size": 92,
+    "color": "#2B3441",
+    "stroke": 14,
+    "x": 540,
+    "y": 246,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t06_e01",
+    "strokeColor": "#FFFFFF",
+    "o": {
+     "text": "자녀 있으면",
+     "font": "BMDOHYEON.ttf",
+     "size": 92,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 246,
+     "runs": []
+    }
+   },
+   {
+    "text": "카드 한도 +100만 원",
+    "font": "BMDOHYEON.ttf",
+    "size": 92,
+    "color": "#2B3441",
+    "stroke": 14,
+    "x": 540,
+    "y": 351,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t06_e02",
+    "strokeColor": "#FFFFFF",
+    "runs": [
+     {
+      "s": 6,
+      "e": 13,
+      "st": {
+       "color": "#D9497A"
+      }
+     }
+    ],
+    "o": {
+     "text": "카드 한도 +100만 원",
+     "font": "BMDOHYEON.ttf",
+     "size": 92,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 351,
+     "runs": [
+      {
+       "s": 6,
+       "e": 13,
+       "st": {
+        "color": "#D9497A"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "text": "자녀 수 따라 최대, 총급여 7천만 원 이하 기준",
+    "font": "BMDOHYEON.ttf",
+    "size": 42,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 540,
+    "y": 474,
+    "lh": 1.36,
+    "role": "box",
+    "eid": "t06_e03",
+    "box": true,
+    "bc": "#FFF8D6",
+    "bk": "#2B3441",
+    "bw": 4,
+    "br": 0,
+    "o": {
+     "text": "자녀 수 따라 최대, 총급여 7천만 원 이하 기준",
+     "font": "BMDOHYEON.ttf",
+     "size": 42,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 474,
+     "runs": []
+    }
+   }
+  ],
+  "acct": "결영이네_카드툰",
+  "ep": "품질시험/결영이네_카드툰/편/03_연말정산",
+  "kind": "카드툰",
+  "세트": ""
+ },
+ {
+  "id": "ct00d336_t07",
+  "name": "03_연말정산 · 7장",
+  "bg": "bg/ct00d336_t07.jpg",
+  "w": 1080,
+  "h": 1440,
+  "layers": [
+   {
+    "text": "초1·2 예체능 학원비",
+    "font": "BMDOHYEON.ttf",
+    "size": 92,
+    "color": "#2B3441",
+    "stroke": 14,
+    "x": 540,
+    "y": 246,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t07_e01",
+    "strokeColor": "#FFFFFF",
+    "o": {
+     "text": "초1·2 예체능 학원비",
+     "font": "BMDOHYEON.ttf",
+     "size": 92,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 246,
+     "runs": []
+    }
+   },
+   {
+    "text": "15% 세액공제",
+    "font": "BMDOHYEON.ttf",
+    "size": 92,
+    "color": "#2B3441",
+    "stroke": 14,
+    "x": 540,
+    "y": 351,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t07_e02",
+    "strokeColor": "#FFFFFF",
+    "runs": [
+     {
+      "s": 0,
+      "e": 3,
+      "st": {
+       "color": "#D9497A"
+      }
+     }
+    ],
+    "o": {
+     "text": "15% 세액공제",
+     "font": "BMDOHYEON.ttf",
+     "size": 92,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 351,
+     "runs": [
+      {
+       "s": 0,
+       "e": 3,
+       "st": {
+        "color": "#D9497A"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "text": "올해부터, 만 9세 미만이면 돼요",
+    "font": "BMDOHYEON.ttf",
+    "size": 44,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 540,
+    "y": 476,
+    "lh": 1.36,
+    "role": "box",
+    "eid": "t07_e03",
+    "box": true,
+    "bc": "#FFF8D6",
+    "bk": "#2B3441",
+    "bw": 4,
+    "br": 0,
+    "o": {
+     "text": "올해부터, 만 9세 미만이면 돼요",
+     "font": "BMDOHYEON.ttf",
+     "size": 44,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 476,
+     "runs": []
+    }
+   }
+  ],
+  "acct": "결영이네_카드툰",
+  "ep": "품질시험/결영이네_카드툰/편/03_연말정산",
+  "kind": "카드툰",
+  "세트": ""
+ },
+ {
+  "id": "ct00d336_t08",
+  "name": "03_연말정산 · 8장",
+  "bg": "bg/ct00d336_t08.jpg",
+  "w": 1080,
+  "h": 1440,
+  "layers": [
+   {
+    "text": "다른 지역에 10만 원",
+    "font": "BMDOHYEON.ttf",
+    "size": 92,
+    "color": "#2B3441",
+    "stroke": 14,
+    "x": 540,
+    "y": 246,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t08_e01",
+    "strokeColor": "#FFFFFF",
+    "o": {
+     "text": "다른 지역에 10만 원",
+     "font": "BMDOHYEON.ttf",
+     "size": 92,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 246,
+     "runs": []
+    }
+   },
+   {
+    "text": "10만 원 돌려받아요",
+    "font": "BMDOHYEON.ttf",
+    "size": 92,
+    "color": "#2B3441",
+    "stroke": 14,
+    "x": 540,
+    "y": 351,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t08_e02",
+    "strokeColor": "#FFFFFF",
+    "runs": [
+     {
+      "s": 0,
+      "e": 5,
+      "st": {
+       "color": "#D9497A"
+      }
+     }
+    ],
+    "o": {
+     "text": "10만 원 돌려받아요",
+     "font": "BMDOHYEON.ttf",
+     "size": 92,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 351,
+     "runs": [
+      {
+       "s": 0,
+       "e": 5,
+       "st": {
+        "color": "#D9497A"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "text": "답례품 3만 원도 받아요. 단, 낼 세금이 있어야 해요",
+    "font": "BMDOHYEON.ttf",
+    "size": 38,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 540,
+    "y": 472,
+    "lh": 1.36,
+    "role": "box",
+    "eid": "t08_e03",
+    "box": true,
+    "bc": "#FFF8D6",
+    "bk": "#2B3441",
+    "bw": 4,
+    "br": 0,
+    "o": {
+     "text": "답례품 3만 원도 받아요. 단, 낼 세금이 있어야 해요",
+     "font": "BMDOHYEON.ttf",
+     "size": 38,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 472,
+     "runs": []
+    }
+   }
+  ],
+  "acct": "결영이네_카드툰",
+  "ep": "품질시험/결영이네_카드툰/편/03_연말정산",
+  "kind": "카드툰",
+  "세트": ""
+ },
+ {
+  "id": "ct00d336_t09",
+  "name": "03_연말정산 · 9장",
+  "bg": "bg/ct00d336_t09.jpg",
+  "w": 1080,
+  "h": 1440,
+  "layers": [
+   {
+    "text": "12월 31일 전",
+    "font": "BMDOHYEON.ttf",
+    "size": 56,
+    "color": "#2B3441",
+    "stroke": 13,
+    "x": 540,
+    "y": 301,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t09_e01",
+    "strokeColor": "#FFFFFF",
+    "o": {
+     "text": "12월 31일 전",
+     "font": "BMDOHYEON.ttf",
+     "size": 56,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 301,
+     "runs": []
+    }
+   },
+   {
+    "text": "체크하기",
+    "font": "BMDOHYEON.ttf",
+    "size": 56,
+    "color": "#2B3441",
+    "stroke": 13,
+    "x": 540,
+    "y": 393,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t09_e02",
+    "strokeColor": "#FFFFFF",
+    "runs": [
+     {
+      "s": 0,
+      "e": 2,
+      "st": {
+       "color": "#D9497A"
+      }
+     }
+    ],
+    "o": {
+     "text": "체크하기",
+     "font": "BMDOHYEON.ttf",
+     "size": 56,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 393,
+     "runs": [
+      {
+       "s": 0,
+       "e": 2,
+       "st": {
+        "color": "#D9497A"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "text": "연봉 × 0.25 넘었으면\n남은 기간",
+    "font": "BMDOHYEON.ttf",
+    "size": 41,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 498,
+    "y": 553,
+    "lh": 1.15,
+    "role": "t",
+    "eid": "t09_e03",
+    "runs": [
+     {
+      "s": 15,
+      "e": 20,
+      "st": {
+       "color": "#8A93A0",
+       "size": 26
+      }
+     }
+    ],
+    "o": {
+     "text": "연봉 × 0.25 넘었으면\n남은 기간",
+     "font": "BMDOHYEON.ttf",
+     "size": 41,
+     "color": "#2B3441",
+     "x": 498,
+     "y": 553,
+     "runs": [
+      {
+       "s": 15,
+       "e": 20,
+       "st": {
+        "color": "#8A93A0",
+        "size": 26
+       }
+      }
+     ]
+    }
+   },
+   {
+    "text": "병원비\n0.03 넘어야 시작",
+    "font": "BMDOHYEON.ttf",
+    "size": 41,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 474,
+    "y": 682,
+    "lh": 1.15,
+    "role": "t",
+    "eid": "t09_e04",
+    "runs": [
+     {
+      "s": 4,
+      "e": 15,
+      "st": {
+       "color": "#8A93A0",
+       "size": 26
+      }
+     }
+    ],
+    "o": {
+     "text": "병원비\n0.03 넘어야 시작",
+     "font": "BMDOHYEON.ttf",
+     "size": 41,
+     "color": "#2B3441",
+     "x": 474,
+     "y": 682,
+     "runs": [
+      {
+       "s": 4,
+       "e": 15,
+       "st": {
+        "color": "#8A93A0",
+        "size": 26
+       }
+      }
+     ]
+    }
+   },
+   {
+    "text": "2024~2026 혼인신고\n1인당 50만 원",
+    "font": "BMDOHYEON.ttf",
+    "size": 41,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 469,
+    "y": 811,
+    "lh": 1.15,
+    "role": "t",
+    "eid": "t09_e05",
+    "runs": [
+     {
+      "s": 15,
+      "e": 24,
+      "st": {
+       "color": "#8A93A0",
+       "size": 26
+      }
+     }
+    ],
+    "o": {
+     "text": "2024~2026 혼인신고\n1인당 50만 원",
+     "font": "BMDOHYEON.ttf",
+     "size": 41,
+     "color": "#2B3441",
+     "x": 469,
+     "y": 811,
+     "runs": [
+      {
+       "s": 15,
+       "e": 24,
+       "st": {
+        "color": "#8A93A0",
+        "size": 26
+       }
+      }
+     ]
+    }
+   },
+   {
+    "text": "초1·2 예체능 학원비\n15%",
+    "font": "BMDOHYEON.ttf",
+    "size": 41,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 464,
+    "y": 963,
+    "lh": 1.15,
+    "role": "t",
+    "eid": "t09_e06",
+    "runs": [
+     {
+      "s": 13,
+      "e": 16,
+      "st": {
+       "color": "#8A93A0",
+       "size": 26
+      }
+     }
+    ],
+    "o": {
+     "text": "초1·2 예체능 학원비\n15%",
+     "font": "BMDOHYEON.ttf",
+     "size": 41,
+     "color": "#2B3441",
+     "x": 464,
+     "y": 963,
+     "runs": [
+      {
+       "s": 13,
+       "e": 16,
+       "st": {
+        "color": "#8A93A0",
+        "size": 26
+       }
+      }
+     ]
+    }
+   },
+   {
+    "text": "고향사랑기부\n10만 원",
+    "font": "BMDOHYEON.ttf",
+    "size": 41,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 471,
+    "y": 1092,
+    "lh": 1.15,
+    "role": "t",
+    "eid": "t09_e07",
+    "runs": [
+     {
+      "s": 7,
+      "e": 12,
+      "st": {
+       "color": "#8A93A0",
+       "size": 26
+      }
+     }
+    ],
+    "o": {
+     "text": "고향사랑기부\n10만 원",
+     "font": "BMDOHYEON.ttf",
+     "size": 41,
+     "color": "#2B3441",
+     "x": 471,
+     "y": 1092,
+     "runs": [
+      {
+       "s": 7,
+       "e": 12,
+       "st": {
+        "color": "#8A93A0",
+        "size": 26
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "acct": "결영이네_카드툰",
+  "ep": "품질시험/결영이네_카드툰/편/03_연말정산",
+  "kind": "카드툰",
+  "세트": ""
+ },
+ {
+  "id": "ct00d336_t10",
+  "name": "03_연말정산 · 10장",
+  "bg": "bg/ct00d336_t10.jpg",
+  "w": 1080,
+  "h": 1440,
+  "layers": [
+   {
+    "text": "같이 연말정산 하는 남편·아내에게 보내주세요",
+    "font": "BMDOHYEON.ttf",
+    "size": 42,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 540,
+    "y": 239,
+    "lh": 1.36,
+    "role": "box",
+    "eid": "t10_e01",
+    "box": true,
+    "bc": "#FFF8D6",
+    "bk": "#2B3441",
+    "bw": 4,
+    "br": 0,
+    "o": {
+     "text": "같이 연말정산 하는 남편·아내에게 보내주세요",
+     "font": "BMDOHYEON.ttf",
+     "size": 42,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 239,
+     "runs": []
+    }
+   },
+   {
+    "text": "우리 부부는",
+    "font": "BMDOHYEON.ttf",
+    "size": 80,
+    "color": "#FFFFFF",
+    "stroke": 14,
+    "x": 540,
+    "y": 998,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t10_e02",
+    "strokeColor": "#2B3441",
+    "o": {
+     "text": "우리 부부는",
+     "font": "BMDOHYEON.ttf",
+     "size": 80,
+     "color": "#FFFFFF",
+     "x": 540,
+     "y": 998,
+     "runs": []
+    }
+   },
+   {
+    "text": "얼마 돌려받을까?",
+    "font": "BMDOHYEON.ttf",
+    "size": 80,
+    "color": "#FFFFFF",
+    "stroke": 14,
+    "x": 540,
+    "y": 1089,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t10_e03",
+    "strokeColor": "#2B3441",
+    "runs": [
+     {
+      "s": 3,
+      "e": 8,
+      "st": {
+       "color": "#D9497A"
+      }
+     }
+    ],
+    "o": {
+     "text": "얼마 돌려받을까?",
+     "font": "BMDOHYEON.ttf",
+     "size": 80,
+     "color": "#FFFFFF",
+     "x": 540,
+     "y": 1089,
+     "runs": [
+      {
+       "s": 3,
+       "e": 8,
+       "st": {
+        "color": "#D9497A"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "text": "댓글에 '계산기' 남겨 주세요",
+    "font": "BMDOHYEON.ttf",
+    "size": 42,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 540,
+    "y": 1201,
+    "lh": 1.36,
+    "role": "box",
+    "eid": "t10_e04",
+    "box": true,
+    "bc": "#FFF8D6",
+    "bk": "#2B3441",
+    "bw": 4,
+    "br": 0,
+    "o": {
+     "text": "댓글에 '계산기' 남겨 주세요",
+     "font": "BMDOHYEON.ttf",
+     "size": 42,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 1201,
+     "runs": []
+    }
+   }
+  ],
+  "acct": "결영이네_카드툰",
+  "ep": "품질시험/결영이네_카드툰/편/03_연말정산",
+  "kind": "카드툰",
+  "세트": ""
+ }
+]
