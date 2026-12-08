@@ -1,0 +1,1066 @@
+[
+ {
+  "id": "ct316cae_t01",
+  "name": "01_치약 · 1장",
+  "bg": "bg/ct316cae_t01.jpg",
+  "w": 1080,
+  "h": 1440,
+  "layers": [
+   {
+    "text": "@we_receipt_",
+    "font": "BMDOHYEON.ttf",
+    "size": 32,
+    "color": "#8A93A0",
+    "stroke": 0,
+    "x": 540,
+    "y": 214,
+    "lh": 1.2,
+    "role": "at",
+    "eid": "t01_e01",
+    "o": {
+     "text": "@we_receipt_",
+     "font": "BMDOHYEON.ttf",
+     "size": 32,
+     "color": "#8A93A0",
+     "x": 540,
+     "y": 214,
+     "runs": []
+    }
+   },
+   {
+    "text": "어린이집",
+    "font": "BMDOHYEON.ttf",
+    "size": 170,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 540,
+    "y": 355,
+    "lh": 1.12,
+    "role": "tl",
+    "eid": "t01_e02",
+    "o": {
+     "text": "어린이집",
+     "font": "BMDOHYEON.ttf",
+     "size": 170,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 355,
+     "runs": []
+    }
+   },
+   {
+    "text": "치약 이건",
+    "font": "BMDOHYEON.ttf",
+    "size": 170,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 540,
+    "y": 552,
+    "lh": 1.12,
+    "role": "tl",
+    "eid": "t01_e03",
+    "runs": [
+     {
+      "s": 3,
+      "e": 5,
+      "st": {
+       "color": "#D9497A"
+      }
+     }
+    ],
+    "o": {
+     "text": "치약 이건",
+     "font": "BMDOHYEON.ttf",
+     "size": 170,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 552,
+     "runs": [
+      {
+       "s": 3,
+       "e": 5,
+       "st": {
+        "color": "#D9497A"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "text": "사지 마세요",
+    "font": "BMDOHYEON.ttf",
+    "size": 162,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 540,
+    "y": 744,
+    "lh": 1.12,
+    "role": "tl",
+    "eid": "t01_e04",
+    "o": {
+     "text": "사지 마세요",
+     "font": "BMDOHYEON.ttf",
+     "size": 162,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 744,
+     "runs": []
+    }
+   },
+   {
+    "text": "현실 육아템 #1",
+    "font": "BMDOHYEON.ttf",
+    "size": 36,
+    "color": "#8A93A0",
+    "stroke": 0,
+    "x": 540,
+    "y": 882,
+    "lh": 1.2,
+    "role": "series",
+    "eid": "t01_e05",
+    "o": {
+     "text": "현실 육아템 #1",
+     "font": "BMDOHYEON.ttf",
+     "size": 36,
+     "color": "#8A93A0",
+     "x": 540,
+     "y": 882,
+     "runs": []
+    }
+   }
+  ],
+  "acct": "결영이네_카드툰",
+  "ep": "품질시험/결영이네_카드툰/편/01_치약",
+  "kind": "카드툰",
+  "세트": ""
+ },
+ {
+  "id": "ct316cae_t02",
+  "name": "01_치약 · 2장",
+  "bg": "bg/ct316cae_t02.jpg",
+  "w": 1080,
+  "h": 1440,
+  "layers": [
+   {
+    "text": "어린이집 등원 치약",
+    "font": "BMDOHYEON.ttf",
+    "size": 44,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 540,
+    "y": 240,
+    "lh": 1.36,
+    "role": "box",
+    "eid": "t02_e01",
+    "box": true,
+    "bc": "#FFF8D6",
+    "bk": "#2B3441",
+    "bw": 4,
+    "br": 0,
+    "o": {
+     "text": "어린이집 등원 치약",
+     "font": "BMDOHYEON.ttf",
+     "size": 44,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 240,
+     "runs": []
+    }
+   },
+   {
+    "text": "그냥 성분 좋은 거",
+    "font": "BMDOHYEON.ttf",
+    "size": 92,
+    "color": "#FFFFFF",
+    "stroke": 14,
+    "x": 540,
+    "y": 364,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t02_e02",
+    "strokeColor": "#2B3441",
+    "o": {
+     "text": "그냥 성분 좋은 거",
+     "font": "BMDOHYEON.ttf",
+     "size": 92,
+     "color": "#FFFFFF",
+     "x": 540,
+     "y": 364,
+     "runs": []
+    }
+   },
+   {
+    "text": "대충 골랐거든요",
+    "font": "BMDOHYEON.ttf",
+    "size": 92,
+    "color": "#FFFFFF",
+    "stroke": 14,
+    "x": 540,
+    "y": 469,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t02_e03",
+    "strokeColor": "#2B3441",
+    "o": {
+     "text": "대충 골랐거든요",
+     "font": "BMDOHYEON.ttf",
+     "size": 92,
+     "color": "#FFFFFF",
+     "x": 540,
+     "y": 469,
+     "runs": []
+    }
+   }
+  ],
+  "acct": "결영이네_카드툰",
+  "ep": "품질시험/결영이네_카드툰/편/01_치약",
+  "kind": "카드툰",
+  "세트": ""
+ },
+ {
+  "id": "ct316cae_t03",
+  "name": "01_치약 · 3장",
+  "bg": "bg/ct316cae_t03.jpg",
+  "w": 1080,
+  "h": 1440,
+  "layers": [
+   {
+    "text": "근데 잠깐…",
+    "font": "BMDOHYEON.ttf",
+    "size": 44,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 540,
+    "y": 240,
+    "lh": 1.36,
+    "role": "box",
+    "eid": "t03_e01",
+    "box": true,
+    "bc": "#FFF8D6",
+    "bk": "#2B3441",
+    "bw": 4,
+    "br": 0,
+    "o": {
+     "text": "근데 잠깐…",
+     "font": "BMDOHYEON.ttf",
+     "size": 44,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 240,
+     "runs": []
+    }
+   },
+   {
+    "text": "어린이집엔 불소 치약",
+    "font": "BMDOHYEON.ttf",
+    "size": 92,
+    "color": "#2B3441",
+    "stroke": 14,
+    "x": 540,
+    "y": 364,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t03_e02",
+    "strokeColor": "#FFFFFF",
+    "runs": [
+     {
+      "s": 6,
+      "e": 8,
+      "st": {
+       "color": "#D9497A"
+      }
+     }
+    ],
+    "o": {
+     "text": "어린이집엔 불소 치약",
+     "font": "BMDOHYEON.ttf",
+     "size": 92,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 364,
+     "runs": [
+      {
+       "s": 6,
+       "e": 8,
+       "st": {
+        "color": "#D9497A"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "text": "보내면 안 된대요!",
+    "font": "BMDOHYEON.ttf",
+    "size": 92,
+    "color": "#2B3441",
+    "stroke": 14,
+    "x": 540,
+    "y": 469,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t03_e03",
+    "strokeColor": "#FFFFFF",
+    "o": {
+     "text": "보내면 안 된대요!",
+     "font": "BMDOHYEON.ttf",
+     "size": 92,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 469,
+     "runs": []
+    }
+   },
+   {
+    "text": "왜?",
+    "font": "NanumBarunpen.ttf",
+    "size": 48,
+    "color": "#2B3441",
+    "stroke": 1,
+    "x": 228,
+    "y": 616,
+    "lh": 1.34,
+    "role": "bub",
+    "eid": "t03_e04",
+    "strokeColor": "#2B3441",
+    "o": {
+     "text": "왜?",
+     "font": "NanumBarunpen.ttf",
+     "size": 48,
+     "color": "#2B3441",
+     "x": 228,
+     "y": 616,
+     "runs": []
+    }
+   }
+  ],
+  "acct": "결영이네_카드툰",
+  "ep": "품질시험/결영이네_카드툰/편/01_치약",
+  "kind": "카드툰",
+  "세트": ""
+ },
+ {
+  "id": "ct316cae_t04",
+  "name": "01_치약 · 4장",
+  "bg": "bg/ct316cae_t04.jpg",
+  "w": 1080,
+  "h": 1440,
+  "layers": [
+   {
+    "text": "만 3세 전엔",
+    "font": "BMDOHYEON.ttf",
+    "size": 56,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 540,
+    "y": 328,
+    "lh": 1.36,
+    "role": "box",
+    "eid": "t04_e01",
+    "box": true,
+    "bc": "#FFF8D6",
+    "bk": "#2B3441",
+    "bw": 4,
+    "br": 0,
+    "o": {
+     "text": "만 3세 전엔",
+     "font": "BMDOHYEON.ttf",
+     "size": 56,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 328,
+     "runs": []
+    }
+   },
+   {
+    "text": "집에서 아침·저녁만\n불소 쌀알만큼!",
+    "font": "BMDOHYEON.ttf",
+    "size": 46,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 540,
+    "y": 491,
+    "lh": 1.36,
+    "role": "box",
+    "eid": "t04_e02",
+    "box": true,
+    "bc": "#FFF8D6",
+    "bk": "#2B3441",
+    "bw": 4,
+    "br": 0,
+    "runs": [
+     {
+      "s": 14,
+      "e": 19,
+      "st": {
+       "color": "#D9497A"
+      }
+     }
+    ],
+    "o": {
+     "text": "집에서 아침·저녁만\n불소 쌀알만큼!",
+     "font": "BMDOHYEON.ttf",
+     "size": 46,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 491,
+     "runs": [
+      {
+       "s": 14,
+       "e": 19,
+       "st": {
+        "color": "#D9497A"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "text": "낮에 어린이집에선 삼켜도 괜찮은\n무불소가 정석이래요",
+    "font": "BMDOHYEON.ttf",
+    "size": 46,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 540,
+    "y": 678,
+    "lh": 1.36,
+    "role": "box",
+    "eid": "t04_e03",
+    "box": true,
+    "bc": "#FFF8D6",
+    "bk": "#2B3441",
+    "bw": 4,
+    "br": 0,
+    "runs": [
+     {
+      "s": 18,
+      "e": 21,
+      "st": {
+       "color": "#D9497A"
+      }
+     }
+    ],
+    "o": {
+     "text": "낮에 어린이집에선 삼켜도 괜찮은\n무불소가 정석이래요",
+     "font": "BMDOHYEON.ttf",
+     "size": 46,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 678,
+     "runs": [
+      {
+       "s": 18,
+       "e": 21,
+       "st": {
+        "color": "#D9497A"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "acct": "결영이네_카드툰",
+  "ep": "품질시험/결영이네_카드툰/편/01_치약",
+  "kind": "카드툰",
+  "세트": ""
+ },
+ {
+  "id": "ct316cae_t05",
+  "name": "01_치약 · 5장",
+  "bg": "bg/ct316cae_t05.jpg",
+  "w": 1080,
+  "h": 1440,
+  "layers": [
+   {
+    "text": "그래서 무불소 시켰는데…",
+    "font": "BMDOHYEON.ttf",
+    "size": 44,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 540,
+    "y": 240,
+    "lh": 1.36,
+    "role": "box",
+    "eid": "t05_e01",
+    "box": true,
+    "bc": "#FFF8D6",
+    "bk": "#2B3441",
+    "bw": 4,
+    "br": 0,
+    "o": {
+     "text": "그래서 무불소 시켰는데…",
+     "font": "BMDOHYEON.ttf",
+     "size": 44,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 240,
+     "runs": []
+    }
+   },
+   {
+    "text": "아뿔싸",
+    "font": "KOTRA-HOPE.otf",
+    "size": 114,
+    "color": "#D9497A",
+    "stroke": 14,
+    "x": 246,
+    "y": 360,
+    "lh": 1,
+    "role": "sfx",
+    "eid": "t05_e02",
+    "strokeColor": "#FFFFFF",
+    "o": {
+     "text": "아뿔싸",
+     "font": "KOTRA-HOPE.otf",
+     "size": 114,
+     "color": "#D9497A",
+     "x": 246,
+     "y": 360,
+     "runs": []
+    }
+   },
+   {
+    "text": "돌려 여는\n뚜껑이네?",
+    "font": "NanumBarunpen.ttf",
+    "size": 48,
+    "color": "#2B3441",
+    "stroke": 1,
+    "x": 282,
+    "y": 534,
+    "lh": 1.34,
+    "role": "bub",
+    "eid": "t05_e03",
+    "strokeColor": "#2B3441",
+    "o": {
+     "text": "돌려 여는\n뚜껑이네?",
+     "font": "NanumBarunpen.ttf",
+     "size": 48,
+     "color": "#2B3441",
+     "x": 282,
+     "y": 534,
+     "runs": []
+    }
+   }
+  ],
+  "acct": "결영이네_카드툰",
+  "ep": "품질시험/결영이네_카드툰/편/01_치약",
+  "kind": "카드툰",
+  "세트": ""
+ },
+ {
+  "id": "ct316cae_t06",
+  "name": "01_치약 · 6장",
+  "bg": "bg/ct316cae_t06.jpg",
+  "w": 1080,
+  "h": 1440,
+  "layers": [
+   {
+    "text": "어린이집에서 애들 줄줄이 양치하는데,\n선생님 바빠 죽겠는데",
+    "font": "BMDOHYEON.ttf",
+    "size": 44,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 540,
+    "y": 270,
+    "lh": 1.36,
+    "role": "box",
+    "eid": "t06_e01",
+    "box": true,
+    "bc": "#FFF8D6",
+    "bk": "#2B3441",
+    "bw": 4,
+    "br": 0,
+    "o": {
+     "text": "어린이집에서 애들 줄줄이 양치하는데,\n선생님 바빠 죽겠는데",
+     "font": "BMDOHYEON.ttf",
+     "size": 44,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 270,
+     "runs": []
+    }
+   },
+   {
+    "text": "언제 뚜껑 돌리고 있어요…",
+    "font": "BMDOHYEON.ttf",
+    "size": 78,
+    "color": "#2B3441",
+    "stroke": 14,
+    "x": 540,
+    "y": 416,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t06_e02",
+    "strokeColor": "#FFFFFF",
+    "runs": [
+     {
+      "s": 3,
+      "e": 5,
+      "st": {
+       "color": "#D9497A"
+      }
+     }
+    ],
+    "o": {
+     "text": "언제 뚜껑 돌리고 있어요…",
+     "font": "BMDOHYEON.ttf",
+     "size": 78,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 416,
+     "runs": [
+      {
+       "s": 3,
+       "e": 5,
+       "st": {
+        "color": "#D9497A"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "acct": "결영이네_카드툰",
+  "ep": "품질시험/결영이네_카드툰/편/01_치약",
+  "kind": "카드툰",
+  "세트": ""
+ },
+ {
+  "id": "ct316cae_t07",
+  "name": "01_치약 · 7장",
+  "bg": "bg/ct316cae_t07.jpg",
+  "w": 1080,
+  "h": 1440,
+  "layers": [
+   {
+    "text": "바로 원터치로 바꿨죠.\n근데 이번엔 제형이 너무 묽어서",
+    "font": "BMDOHYEON.ttf",
+    "size": 44,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 540,
+    "y": 270,
+    "lh": 1.36,
+    "role": "box",
+    "eid": "t07_e01",
+    "box": true,
+    "bc": "#FFF8D6",
+    "bk": "#2B3441",
+    "bw": 4,
+    "br": 0,
+    "o": {
+     "text": "바로 원터치로 바꿨죠.\n근데 이번엔 제형이 너무 묽어서",
+     "font": "BMDOHYEON.ttf",
+     "size": 44,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 270,
+     "runs": []
+    }
+   },
+   {
+    "text": "줄줄 흘러내림…",
+    "font": "BMDOHYEON.ttf",
+    "size": 92,
+    "color": "#2B3441",
+    "stroke": 14,
+    "x": 540,
+    "y": 424,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t07_e02",
+    "strokeColor": "#FFFFFF",
+    "runs": [
+     {
+      "s": 0,
+      "e": 2,
+      "st": {
+       "color": "#D9497A"
+      }
+     }
+    ],
+    "o": {
+     "text": "줄줄 흘러내림…",
+     "font": "BMDOHYEON.ttf",
+     "size": 92,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 424,
+     "runs": [
+      {
+       "s": 0,
+       "e": 2,
+       "st": {
+        "color": "#D9497A"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "acct": "결영이네_카드툰",
+  "ep": "품질시험/결영이네_카드툰/편/01_치약",
+  "kind": "카드툰",
+  "세트": ""
+ },
+ {
+  "id": "ct316cae_t08",
+  "name": "01_치약 · 8장",
+  "bg": "bg/ct316cae_t08.jpg",
+  "w": 1080,
+  "h": 1440,
+  "layers": [
+   {
+    "text": "결국 못 쓰고 또 주문…\n치약 하나 정착하는 데 돈만 2번,",
+    "font": "BMDOHYEON.ttf",
+    "size": 44,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 540,
+    "y": 270,
+    "lh": 1.36,
+    "role": "box",
+    "eid": "t08_e01",
+    "box": true,
+    "bc": "#FFF8D6",
+    "bk": "#2B3441",
+    "bw": 4,
+    "br": 0,
+    "o": {
+     "text": "결국 못 쓰고 또 주문…\n치약 하나 정착하는 데 돈만 2번,",
+     "font": "BMDOHYEON.ttf",
+     "size": 44,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 270,
+     "runs": []
+    }
+   },
+   {
+    "text": "한 1만 원 그냥 버린 셈이에요",
+    "font": "BMDOHYEON.ttf",
+    "size": 72,
+    "color": "#2B3441",
+    "stroke": 14,
+    "x": 540,
+    "y": 413,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t08_e02",
+    "strokeColor": "#FFFFFF",
+    "runs": [
+     {
+      "s": 2,
+      "e": 6,
+      "st": {
+       "color": "#D9497A"
+      }
+     }
+    ],
+    "o": {
+     "text": "한 1만 원 그냥 버린 셈이에요",
+     "font": "BMDOHYEON.ttf",
+     "size": 72,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 413,
+     "runs": [
+      {
+       "s": 2,
+       "e": 6,
+       "st": {
+        "color": "#D9497A"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "acct": "결영이네_카드툰",
+  "ep": "품질시험/결영이네_카드툰/편/01_치약",
+  "kind": "카드툰",
+  "세트": ""
+ },
+ {
+  "id": "ct316cae_t09",
+  "name": "01_치약 · 9장",
+  "bg": "bg/ct316cae_t09.jpg",
+  "w": 1080,
+  "h": 1440,
+  "layers": [
+   {
+    "text": "세 번째 만에 찾은 정착템!",
+    "font": "BMDOHYEON.ttf",
+    "size": 80,
+    "color": "#2B3441",
+    "stroke": 14,
+    "x": 540,
+    "y": 240,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t09_e01",
+    "strokeColor": "#FFFFFF",
+    "runs": [
+     {
+      "s": 11,
+      "e": 15,
+      "st": {
+       "color": "#D9497A"
+      }
+     }
+    ],
+    "o": {
+     "text": "세 번째 만에 찾은 정착템!",
+     "font": "BMDOHYEON.ttf",
+     "size": 80,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 240,
+     "runs": [
+      {
+       "s": 11,
+       "e": 15,
+       "st": {
+        "color": "#D9497A"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "text": "무불소",
+    "font": "BMDOHYEON.ttf",
+    "size": 40,
+    "color": "#D9497A",
+    "stroke": 0,
+    "x": 226,
+    "y": 1040,
+    "lh": 1.2,
+    "role": "pill",
+    "eid": "t09_e02",
+    "box": true,
+    "bc": "#FFFFFF",
+    "bk": "#D9497A",
+    "bw": 5,
+    "br": 60,
+    "o": {
+     "text": "무불소",
+     "font": "BMDOHYEON.ttf",
+     "size": 40,
+     "color": "#D9497A",
+     "x": 226,
+     "y": 1040,
+     "runs": []
+    }
+   },
+   {
+    "text": "원터치 뚜껑",
+    "font": "BMDOHYEON.ttf",
+    "size": 40,
+    "color": "#D9497A",
+    "stroke": 0,
+    "x": 470,
+    "y": 1040,
+    "lh": 1.2,
+    "role": "pill",
+    "eid": "t09_e03",
+    "box": true,
+    "bc": "#FFFFFF",
+    "bk": "#D9497A",
+    "bw": 5,
+    "br": 60,
+    "o": {
+     "text": "원터치 뚜껑",
+     "font": "BMDOHYEON.ttf",
+     "size": 40,
+     "color": "#D9497A",
+     "x": 470,
+     "y": 1040,
+     "runs": []
+    }
+   },
+   {
+    "text": "안 흐르는 점도",
+    "font": "BMDOHYEON.ttf",
+    "size": 40,
+    "color": "#D9497A",
+    "stroke": 0,
+    "x": 784,
+    "y": 1040,
+    "lh": 1.2,
+    "role": "pill",
+    "eid": "t09_e04",
+    "box": true,
+    "bc": "#FFFFFF",
+    "bk": "#D9497A",
+    "bw": 5,
+    "br": 60,
+    "o": {
+     "text": "안 흐르는 점도",
+     "font": "BMDOHYEON.ttf",
+     "size": 40,
+     "color": "#D9497A",
+     "x": 784,
+     "y": 1040,
+     "runs": []
+    }
+   },
+   {
+    "text": "원터치 뚜껑에 안 흐르는 점도,\n무불소까지 딱 맞더라고요",
+    "font": "BMDOHYEON.ttf",
+    "size": 42,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 540,
+    "y": 1173,
+    "lh": 1.36,
+    "role": "box",
+    "eid": "t09_e05",
+    "box": true,
+    "bc": "#FFF8D6",
+    "bk": "#2B3441",
+    "bw": 4,
+    "br": 0,
+    "o": {
+     "text": "원터치 뚜껑에 안 흐르는 점도,\n무불소까지 딱 맞더라고요",
+     "font": "BMDOHYEON.ttf",
+     "size": 42,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 1173,
+     "runs": []
+    }
+   }
+  ],
+  "acct": "결영이네_카드툰",
+  "ep": "품질시험/결영이네_카드툰/편/01_치약",
+  "kind": "카드툰",
+  "세트": ""
+ },
+ {
+  "id": "ct316cae_t10",
+  "name": "01_치약 · 10장",
+  "bg": "bg/ct316cae_t10.jpg",
+  "w": 1080,
+  "h": 1440,
+  "layers": [
+   {
+    "text": "돈 아끼는 현실 육아템 #1!",
+    "font": "BMDOHYEON.ttf",
+    "size": 44,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 540,
+    "y": 240,
+    "lh": 1.36,
+    "role": "box",
+    "eid": "t10_e01",
+    "box": true,
+    "bc": "#FFF8D6",
+    "bk": "#2B3441",
+    "bw": 4,
+    "br": 0,
+    "o": {
+     "text": "돈 아끼는 현실 육아템 #1!",
+     "font": "BMDOHYEON.ttf",
+     "size": 44,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 240,
+     "runs": []
+    }
+   },
+   {
+    "text": "저처럼 3번 사지 말고",
+    "font": "BMDOHYEON.ttf",
+    "size": 80,
+    "color": "#FFFFFF",
+    "stroke": 14,
+    "x": 540,
+    "y": 941,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t10_e02",
+    "strokeColor": "#2B3441",
+    "runs": [
+     {
+      "s": 4,
+      "e": 6,
+      "st": {
+       "color": "#D9497A"
+      }
+     }
+    ],
+    "o": {
+     "text": "저처럼 3번 사지 말고",
+     "font": "BMDOHYEON.ttf",
+     "size": 80,
+     "color": "#FFFFFF",
+     "x": 540,
+     "y": 941,
+     "runs": [
+      {
+       "s": 4,
+       "e": 6,
+       "st": {
+        "color": "#D9497A"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "text": "한 번에 가세요",
+    "font": "BMDOHYEON.ttf",
+    "size": 80,
+    "color": "#FFFFFF",
+    "stroke": 14,
+    "x": 540,
+    "y": 1032,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "t10_e03",
+    "strokeColor": "#2B3441",
+    "o": {
+     "text": "한 번에 가세요",
+     "font": "BMDOHYEON.ttf",
+     "size": 80,
+     "color": "#FFFFFF",
+     "x": 540,
+     "y": 1032,
+     "runs": []
+    }
+   },
+   {
+    "text": "정착 치약 궁금하면\n댓글에 '치약' 남겨 주세요",
+    "font": "BMDOHYEON.ttf",
+    "size": 42,
+    "color": "#2B3441",
+    "stroke": 0,
+    "x": 540,
+    "y": 1173,
+    "lh": 1.36,
+    "role": "box",
+    "eid": "t10_e04",
+    "box": true,
+    "bc": "#FFF8D6",
+    "bk": "#2B3441",
+    "bw": 4,
+    "br": 0,
+    "o": {
+     "text": "정착 치약 궁금하면\n댓글에 '치약' 남겨 주세요",
+     "font": "BMDOHYEON.ttf",
+     "size": 42,
+     "color": "#2B3441",
+     "x": 540,
+     "y": 1173,
+     "runs": []
+    }
+   }
+  ],
+  "acct": "결영이네_카드툰",
+  "ep": "품질시험/결영이네_카드툰/편/01_치약",
+  "kind": "카드툰",
+  "세트": ""
+ }
+]
