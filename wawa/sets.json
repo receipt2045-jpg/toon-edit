@@ -1,0 +1,394 @@
+{
+ "설명": "계정 방향에 맞는 글꼴 세트(12/6 눈누 인기 글꼴로 바꿈). 처음 설정 때 toonkit.py fonts <계정> 으로 추천 3개를 보고 하나를 고르면 계정.json 의 글꼴·표지에 고정된다. 편마다 바꾸려면 만화.json 에 \"글꼴\"·\"표지\" 를 넣거나 「툰 표지 고치기」 편집기에서 고친다. '눈누:' 글꼴은 처음 쓸 때 jsdelivr 에서 받아 fonts/_눈누/ 에 둔다(재배포 금지 글꼴이 있어 툰키트에 파일을 넣지 않는다). 전부 인쇄·웹·영상 상업 이용 가능(눈누 라이선스 표 확인 12/6). 세트에는 웹 임베딩까지 되는 글꼴만 넣는다(표지 편집기에 파일을 올려야 해서). GS혜자로운체·메모먼트 꾹꾹체(임베딩 금지)·여기어때 잘난체(조건부)는 '글꼴' 목록에만 두고 편 만화.json 에서 직접 쓸 수 있다. 코트라 희망은 재배포 금지라 넣지 않는다.",
+ "글꼴": {
+  "페이퍼로지EB": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2",
+  "페이퍼로지BK": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-9Black.woff2",
+  "페이퍼로지SB": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+  "어그로": "눈누:projectnoonnu/noonfonts_2108@1.1/SBAggroB.woff",
+  "잘난": "눈누:projectnoonnu/noonfonts_four@1.2/JalnanOTF00.woff",
+  "감다살": "눈누:Project-Noonnu/2611101345@font-412/font-412/감다살체.woff2",
+  "떡상": "눈누:Project-Noonnu/2610132210@font-344/font-344/떡상체.woff2",
+  "혜자": "눈누:Project-Noonnu/2610102356@gs/gs/GSHYEJAROUNTTF-Bold.woff2",
+  "써라운드": "눈누:projectnoonnu/noonfonts_2105_2@1.0/Cafe24Ssurround.woff",
+  "느좋": "눈누:Project-Noonnu/2610081905@r/r/느좋체R.woff2",
+  "히피": "눈누:Project-Noonnu/2610081905@hippie/hippie/hippie_히피체.woff2",
+  "꾹꾹": "눈누:projectnoonnu/2508-2@1.0/memomentKkukKkuk.woff2",
+  "꾸불림": "눈누:projectnoonnu/2410-1@1.0/BMkkubulimTTF-Regular.woff2",
+  "이서윤": "눈누:projectnoonnu/noonfonts_2202-2@1.0/LeeSeoyun.woff",
+  "콘콘": "눈누:projectnoonnu/2412-1@1.0/Ownglyph_corncorn-Rg.woff2",
+  "히조이": "눈누:Project-Noonnu/2611080015@heejoy-thin/heejoy-thin/HEEJOY-Medium.woff2"
+ },
+ "세트": [
+  {
+   "이름": "말랑 정보",
+   "어울림": [
+    "경제",
+    "재테크",
+    "유치원",
+    "용어",
+    "정보",
+    "쉽게",
+    "초보",
+    "주린이",
+    "부린이",
+    "기초"
+   ],
+   "느낌": "카페24 써라운드 동글한 굵은 제목 + 콘콘체 손글씨 말풍선 — 어려운 돈 얘기를 귀엽게",
+   "제목": "눈누:projectnoonnu/noonfonts_2105_2@1.0/Cafe24Ssurround.woff",
+   "강조": "눈누:projectnoonnu/noonfonts_2105_2@1.0/Cafe24Ssurround.woff",
+   "첫줄": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2",
+   "본문": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+   "손글씨": "눈누:projectnoonnu/2412-1@1.0/Ownglyph_corncorn-Rg.woff2"
+  },
+  {
+   "이름": "꿀팁 정보",
+   "어울림": [
+    "경제",
+    "정보",
+    "꿀팁",
+    "생활",
+    "절약",
+    "살림",
+    "가계부",
+    "통장"
+   ],
+   "느낌": "떡상체 말랑한 제목 + 꾸불림 손글씨 — 친근한 꿀팁 계정",
+   "제목": "눈누:Project-Noonnu/2610132210@font-344/font-344/떡상체.woff2",
+   "강조": "눈누:Project-Noonnu/2610132210@font-344/font-344/떡상체.woff2",
+   "첫줄": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2",
+   "본문": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+   "손글씨": "눈누:projectnoonnu/2410-1@1.0/BMkkubulimTTF-Regular.woff2"
+  },
+  {
+   "이름": "또렷 뉴스",
+   "어울림": [
+    "뉴스",
+    "시황",
+    "주식",
+    "부동산",
+    "경고",
+    "손해",
+    "속보",
+    "투자",
+    "금리"
+   ],
+   "느낌": "어그로체 굵은 제목(유튜브 썸네일 글꼴) — 경고·소식형 표지",
+   "제목": "눈누:projectnoonnu/noonfonts_2108@1.1/SBAggroB.woff",
+   "강조": "눈누:projectnoonnu/noonfonts_2108@1.1/SBAggroB.woff",
+   "첫줄": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-9Black.woff2",
+   "본문": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+   "손글씨": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2"
+  },
+  {
+   "이름": "센 썰",
+   "어울림": [
+    "썰",
+    "웃긴",
+    "밈",
+    "부부",
+    "남편",
+    "아내",
+    "회사",
+    "직장",
+    "공감"
+   ],
+   "느낌": "페이퍼로지 블랙 짧고 센 제목 + 히피체 손글씨 강조·말풍선",
+   "제목": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-9Black.woff2",
+   "강조": "눈누:Project-Noonnu/2610081905@hippie/hippie/hippie_히피체.woff2",
+   "첫줄": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2",
+   "본문": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+   "손글씨": "눈누:Project-Noonnu/2610081905@hippie/hippie/hippie_히피체.woff2"
+  },
+  {
+   "이름": "귀여운 일상",
+   "어울림": [
+    "일상",
+    "육아",
+    "아이",
+    "아기",
+    "반려",
+    "강아지",
+    "고양이",
+    "커플",
+    "연애",
+    "귀여운"
+   ],
+   "느낌": "꾸불림체 꾸물꾸물 제목 + 콘콘체 손글씨 말풍선",
+   "제목": "눈누:projectnoonnu/2410-1@1.0/BMkkubulimTTF-Regular.woff2",
+   "강조": "눈누:projectnoonnu/2410-1@1.0/BMkkubulimTTF-Regular.woff2",
+   "첫줄": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2",
+   "본문": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+   "손글씨": "눈누:projectnoonnu/2412-1@1.0/Ownglyph_corncorn-Rg.woff2"
+  },
+  {
+   "이름": "다이어리 손글씨",
+   "어울림": [
+    "다이어리",
+    "기록",
+    "일기",
+    "감성",
+    "자취",
+    "브이로그",
+    "학생"
+   ],
+   "느낌": "히피체 제목 + 꾸불림 강조 + 이서윤체 펜글씨 — 일기장 느낌",
+   "제목": "눈누:Project-Noonnu/2610081905@hippie/hippie/hippie_히피체.woff2",
+   "강조": "눈누:projectnoonnu/2410-1@1.0/BMkkubulimTTF-Regular.woff2",
+   "첫줄": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2",
+   "본문": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+   "손글씨": "눈누:projectnoonnu/noonfonts_2202-2@1.0/LeeSeoyun.woff"
+  },
+  {
+   "이름": "잔잔 에세이",
+   "어울림": [
+    "에세이",
+    "위로",
+    "결혼",
+    "웨딩",
+    "책",
+    "독서",
+    "마음",
+    "감성",
+    "명언"
+   ],
+   "느낌": "감다살체 가늘고 세련된 제목 + 느좋체 손글씨 — 조용하고 감성적",
+   "제목": "눈누:Project-Noonnu/2611101345@font-412/font-412/감다살체.woff2",
+   "강조": "눈누:Project-Noonnu/2611101345@font-412/font-412/감다살체.woff2",
+   "첫줄": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2",
+   "본문": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+   "손글씨": "눈누:Project-Noonnu/2610081905@r/r/느좋체R.woff2"
+  },
+  {
+   "이름": "집밥 메모",
+   "어울림": [
+    "요리",
+    "집밥",
+    "레시피",
+    "식단",
+    "장보기",
+    "도시락",
+    "카페",
+    "맛집"
+   ],
+   "느낌": "떡상체 제목 + 히조이 손글씨 — 냉장고 메모지 느낌",
+   "제목": "눈누:Project-Noonnu/2610132210@font-344/font-344/떡상체.woff2",
+   "강조": "눈누:Project-Noonnu/2610132210@font-344/font-344/떡상체.woff2",
+   "첫줄": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2",
+   "본문": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+   "손글씨": "눈누:Project-Noonnu/2611080015@heejoy-thin/heejoy-thin/HEEJOY-Medium.woff2"
+  },
+  {
+   "이름": "붓 강조",
+   "어울림": [
+    "다짐",
+    "동기",
+    "운동",
+    "다이어트",
+    "챌린지",
+    "도전",
+    "경고"
+   ],
+   "느낌": "페이퍼로지 블랙 제목에 붓글씨 한 단어 — 챌린지·다짐형",
+   "제목": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-9Black.woff2",
+   "강조": "EastSeaDokdo-Regular.ttf",
+   "첫줄": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2",
+   "본문": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+   "손글씨": "눈누:projectnoonnu/2410-1@1.0/BMkkubulimTTF-Regular.woff2"
+  }
+ ],
+ "주제보정": [
+  {
+   "후킹": [
+    "P2"
+   ],
+   "말": "경고·손해형 표지는 강조를 굵고 각지게",
+   "강조": "눈누:projectnoonnu/noonfonts_2108@1.1/SBAggroB.woff"
+  },
+  {
+   "후킹": [
+    "P5",
+    "P11"
+   ],
+   "말": "사연·대사형 표지는 제목을 손글씨로",
+   "제목": "눈누:Project-Noonnu/2610081905@hippie/hippie/hippie_히피체.woff2"
+  }
+ ],
+ "예전세트": [
+  {
+   "이름": "말랑 정보",
+   "어울림": [
+    "경제",
+    "재테크",
+    "유치원",
+    "용어",
+    "정보",
+    "쉽게",
+    "초보",
+    "주린이",
+    "부린이",
+    "기초"
+   ],
+   "느낌": "어려운 내용을 귀엽게 — 둥근 굵은 제목, 말풍선은 또박또박",
+   "제목": "Dunggeunmiso-B.otf",
+   "강조": "Dunggeunmiso-B.otf",
+   "첫줄": "Pretendard-ExtraBold.otf",
+   "본문": "Pretendard-Bold.otf",
+   "손글씨": "구글:Gowun Dodum"
+  },
+  {
+   "이름": "주아 정보",
+   "어울림": [
+    "경제",
+    "정보",
+    "꿀팁",
+    "생활",
+    "절약",
+    "살림",
+    "가계부",
+    "통장"
+   ],
+   "느낌": "배민 주아체 계열 동글동글 — 친근한 꿀팁 계정",
+   "제목": "구글:Jua",
+   "강조": "구글:Jua",
+   "첫줄": "Pretendard-ExtraBold.otf",
+   "본문": "Pretendard-Bold.otf",
+   "손글씨": "구글:Jua"
+  },
+  {
+   "이름": "또렷 뉴스",
+   "어울림": [
+    "뉴스",
+    "시황",
+    "주식",
+    "부동산",
+    "경고",
+    "손해",
+    "속보",
+    "투자",
+    "금리"
+   ],
+   "느낌": "신문 헤드라인처럼 굵고 각진 제목 — 경고·소식형 표지",
+   "제목": "구글:Black Han Sans",
+   "강조": "구글:Black Han Sans",
+   "첫줄": "Pretendard-ExtraBold.otf",
+   "본문": "Pretendard-Bold.otf",
+   "손글씨": "NanumSquareEB.ttf"
+  },
+  {
+   "이름": "도현 썰",
+   "어울림": [
+    "썰",
+    "웃긴",
+    "밈",
+    "부부",
+    "남편",
+    "아내",
+    "회사",
+    "직장",
+    "공감"
+   ],
+   "느낌": "배민 도현 계열 — 짧고 센 썰 제목, 말풍선은 손글씨",
+   "제목": "BMDOHYEON.ttf",
+   "강조": "BMDOHYEON.ttf",
+   "첫줄": "Pretendard-ExtraBold.otf",
+   "본문": "Pretendard-Bold.otf",
+   "손글씨": "구글:Gaegu:700"
+  },
+  {
+   "이름": "귀여운 일상",
+   "어울림": [
+    "일상",
+    "육아",
+    "아이",
+    "아기",
+    "반려",
+    "강아지",
+    "고양이",
+    "커플",
+    "연애",
+    "귀여운"
+   ],
+   "느낌": "구미로맨스 둥근 제목 + 개구쟁이 손글씨 말풍선",
+   "제목": "GumiRomance.ttf",
+   "강조": "GumiRomance.ttf",
+   "첫줄": "구글:Gowun Dodum",
+   "본문": "구글:Gowun Dodum",
+   "손글씨": "구글:Gaegu:700"
+  },
+  {
+   "이름": "다이어리 손글씨",
+   "어울림": [
+    "다이어리",
+    "기록",
+    "일기",
+    "감성",
+    "자취",
+    "브이로그",
+    "학생"
+   ],
+   "느낌": "펜으로 쓴 일기장 — 제목도 손글씨",
+   "제목": "Ownglyph-ParkDaHyun.ttf",
+   "강조": "구글:Dokdo",
+   "첫줄": "구글:Gowun Dodum",
+   "본문": "구글:Gowun Dodum",
+   "손글씨": "Ownglyph-ParkDaHyun.ttf"
+  },
+  {
+   "이름": "잔잔 에세이",
+   "어울림": [
+    "에세이",
+    "위로",
+    "결혼",
+    "웨딩",
+    "책",
+    "독서",
+    "마음",
+    "감성",
+    "명언"
+   ],
+   "느낌": "명조 제목 + 나눔손글씨 펜 — 조용하고 단정",
+   "제목": "구글:Gowun Batang:700",
+   "강조": "구글:Gowun Batang:700",
+   "첫줄": "구글:Gowun Dodum",
+   "본문": "구글:Gowun Dodum",
+   "손글씨": "구글:Nanum Pen Script"
+  },
+  {
+   "이름": "집밥 메모",
+   "어울림": [
+    "요리",
+    "집밥",
+    "레시피",
+    "식단",
+    "장보기",
+    "도시락",
+    "카페",
+    "맛집"
+   ],
+   "느낌": "냉장고 메모지 같은 동글한 글씨",
+   "제목": "구글:Dongle:700",
+   "강조": "구글:Dongle:700",
+   "첫줄": "Pretendard-ExtraBold.otf",
+   "본문": "Pretendard-Bold.otf",
+   "손글씨": "구글:Poor Story"
+  },
+  {
+   "이름": "붓 강조",
+   "어울림": [
+    "다짐",
+    "동기",
+    "운동",
+    "다이어트",
+    "챌린지",
+    "도전",
+    "경고"
+   ],
+   "느낌": "붓으로 쓴 한 단어 강조 — 챌린지·다짐형",
+   "제목": "Pretendard-ExtraBold.otf",
+   "강조": "EastSeaDokdo-Regular.ttf",
+   "첫줄": "Pretendard-ExtraBold.otf",
+   "본문": "Pretendard-Bold.otf",
+   "손글씨": "구글:Gaegu:700"
+  }
+ ]
+}

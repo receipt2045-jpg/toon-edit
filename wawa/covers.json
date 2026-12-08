@@ -1,0 +1,863 @@
+[
+ {
+  "id": "wawa02_c01",
+  "name": "1장",
+  "bg": "bg/wawa02_c01.jpg",
+  "w": 1080,
+  "h": 1440,
+  "layers": [
+   {
+    "text": "외국계 첫 입사\n왜 이렇게 어려울까",
+    "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2",
+    "size": 167,
+    "color": "#1F2A5C",
+    "stroke": 16,
+    "x": 540,
+    "y": 302,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "c01_e01",
+    "strokeColor": "#FFFFFF",
+    "runs": [
+     {
+      "s": 4,
+      "e": 8,
+      "st": {
+       "color": "#C8102E"
+      }
+     },
+     {
+      "s": 9,
+      "e": 19,
+      "st": {
+       "size": 129
+      }
+     }
+    ],
+    "o": {
+     "text": "외국계 첫 입사\n왜 이렇게 어려울까",
+     "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2",
+     "size": 167,
+     "color": "#1F2A5C",
+     "x": 540,
+     "y": 302,
+     "runs": [
+      {
+       "s": 0,
+       "e": 4,
+       "st": {
+        "size": 167
+       }
+      },
+      {
+       "s": 4,
+       "e": 8,
+       "st": {
+        "color": "#C8102E",
+        "size": 167
+       }
+      },
+      {
+       "s": 9,
+       "e": 19,
+       "st": {
+        "size": 129
+       }
+      }
+     ]
+    }
+   },
+   {
+    "text": "외국계 경험이",
+    "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+    "size": 55,
+    "color": "#1F2A5C",
+    "stroke": 0,
+    "x": 250,
+    "y": 729,
+    "lh": 1.2,
+    "role": "svgtext",
+    "eid": "c01_e02",
+    "o": {
+     "text": "외국계 경험이",
+     "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+     "size": 55,
+     "color": "#1F2A5C",
+     "x": 250,
+     "y": 729,
+     "runs": []
+    }
+   },
+   {
+    "text": "없는데요..",
+    "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+    "size": 55,
+    "color": "#1F2A5C",
+    "stroke": 0,
+    "x": 250,
+    "y": 796,
+    "lh": 1.2,
+    "role": "svgtext",
+    "eid": "c01_e03",
+    "o": {
+     "text": "없는데요..",
+     "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+     "size": 55,
+     "color": "#1F2A5C",
+     "x": 250,
+     "y": 796,
+     "runs": []
+    }
+   }
+  ],
+  "acct": "와와",
+  "ep": "품질시험/와와/편/02_첫입사/레퍼런스형",
+  "kind": "손카드",
+  "세트": ""
+ },
+ {
+  "id": "wawa02_c02",
+  "name": "2장",
+  "bg": "bg/wawa02_c02.jpg",
+  "w": 1080,
+  "h": 1440,
+  "layers": [
+   {
+    "text": "외국계가 보는 것들",
+    "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2",
+    "size": 107,
+    "color": "#1F2A5C",
+    "stroke": 0,
+    "x": 540,
+    "y": 207,
+    "lh": 1.2,
+    "role": "text",
+    "eid": "c02_e01",
+    "o": {
+     "text": "외국계가 보는 것들",
+     "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2",
+     "size": 107,
+     "color": "#1F2A5C",
+     "x": 540,
+     "y": 207,
+     "runs": []
+    }
+   },
+   {
+    "text": "- 첫 입사 편 -",
+    "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+    "size": 51,
+    "color": "#6B7280",
+    "stroke": 0,
+    "x": 540,
+    "y": 317,
+    "lh": 1.2,
+    "role": "text",
+    "eid": "c02_e02",
+    "o": {
+     "text": "- 첫 입사 편 -",
+     "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+     "size": 51,
+     "color": "#6B7280",
+     "x": 540,
+     "y": 317,
+     "runs": []
+    }
+   },
+   {
+    "text": "비즈니스 영어",
+    "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+    "size": 48,
+    "color": "#1F2A5C",
+    "stroke": 0,
+    "x": 215,
+    "y": 468,
+    "lh": 1.2,
+    "role": "svgtext",
+    "eid": "c02_e03",
+    "o": {
+     "text": "비즈니스 영어",
+     "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+     "size": 48,
+     "color": "#1F2A5C",
+     "x": 215,
+     "y": 468,
+     "runs": []
+    }
+   },
+   {
+    "text": "영문 이력서",
+    "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+    "size": 48,
+    "color": "#1F2A5C",
+    "stroke": 0,
+    "x": 205,
+    "y": 648,
+    "lh": 1.2,
+    "role": "svgtext",
+    "eid": "c02_e04",
+    "o": {
+     "text": "영문 이력서",
+     "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+     "size": 48,
+     "color": "#1F2A5C",
+     "x": 205,
+     "y": 648,
+     "runs": []
+    }
+   },
+   {
+    "text": "영어 면접",
+    "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+    "size": 48,
+    "color": "#1F2A5C",
+    "stroke": 0,
+    "x": 215,
+    "y": 828,
+    "lh": 1.2,
+    "role": "svgtext",
+    "eid": "c02_e05",
+    "o": {
+     "text": "영어 면접",
+     "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+     "size": 48,
+     "color": "#1F2A5C",
+     "x": 215,
+     "y": 828,
+     "runs": []
+    }
+   },
+   {
+    "text": "직무 경력",
+    "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+    "size": 48,
+    "color": "#1F2A5C",
+    "stroke": 0,
+    "x": 210,
+    "y": 1008,
+    "lh": 1.2,
+    "role": "svgtext",
+    "eid": "c02_e06",
+    "o": {
+     "text": "직무 경력",
+     "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+     "size": 48,
+     "color": "#1F2A5C",
+     "x": 210,
+     "y": 1008,
+     "runs": []
+    }
+   },
+   {
+    "text": "해외 협업 경험",
+    "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+    "size": 48,
+    "color": "#1F2A5C",
+    "stroke": 0,
+    "x": 845,
+    "y": 468,
+    "lh": 1.2,
+    "role": "svgtext",
+    "eid": "c02_e07",
+    "o": {
+     "text": "해외 협업 경험",
+     "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+     "size": 48,
+     "color": "#1F2A5C",
+     "x": 845,
+     "y": 468,
+     "runs": []
+    }
+   },
+   {
+    "text": "링크드인",
+    "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+    "size": 48,
+    "color": "#1F2A5C",
+    "stroke": 0,
+    "x": 870,
+    "y": 648,
+    "lh": 1.2,
+    "role": "svgtext",
+    "eid": "c02_e08",
+    "o": {
+     "text": "링크드인",
+     "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+     "size": 48,
+     "color": "#1F2A5C",
+     "x": 870,
+     "y": 648,
+     "runs": []
+    }
+   },
+   {
+    "text": "커뮤니케이션",
+    "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+    "size": 48,
+    "color": "#1F2A5C",
+    "stroke": 0,
+    "x": 860,
+    "y": 828,
+    "lh": 1.2,
+    "role": "svgtext",
+    "eid": "c02_e09",
+    "o": {
+     "text": "커뮤니케이션",
+     "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+     "size": 48,
+     "color": "#1F2A5C",
+     "x": 860,
+     "y": 828,
+     "runs": []
+    }
+   },
+   {
+    "text": "외국계 경험",
+    "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+    "size": 59,
+    "color": "#C8102E",
+    "stroke": 0,
+    "x": 845,
+    "y": 1017,
+    "lh": 1.2,
+    "role": "svgtext",
+    "eid": "c02_e10",
+    "o": {
+     "text": "외국계 경험",
+     "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+     "size": 59,
+     "color": "#C8102E",
+     "x": 845,
+     "y": 1017,
+     "runs": []
+    }
+   },
+   {
+    "text": "그중 제일 크게 보는 건 '외국계 경험'",
+    "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+    "size": 64,
+    "color": "#1F2A5C",
+    "stroke": 0,
+    "x": 540,
+    "y": 1270,
+    "lh": 1.2,
+    "role": "text",
+    "eid": "c02_e11",
+    "runs": [
+     {
+      "s": 14,
+      "e": 22,
+      "st": {
+       "color": "#C8102E"
+      }
+     }
+    ],
+    "o": {
+     "text": "그중 제일 크게 보는 건 '외국계 경험'",
+     "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+     "size": 64,
+     "color": "#1F2A5C",
+     "x": 540,
+     "y": 1270,
+     "runs": [
+      {
+       "s": 14,
+       "e": 22,
+       "st": {
+        "color": "#C8102E"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "acct": "와와",
+  "ep": "품질시험/와와/편/02_첫입사/레퍼런스형",
+  "kind": "손카드",
+  "세트": ""
+ },
+ {
+  "id": "wawa02_c03",
+  "name": "3장",
+  "bg": "bg/wawa02_c03.jpg",
+  "w": 1080,
+  "h": 1440,
+  "layers": [
+   {
+    "text": "첫 진입 장벽이\n제일 높아요",
+    "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2",
+    "size": 131,
+    "color": "#1F2A5C",
+    "stroke": 16,
+    "x": 540,
+    "y": 305,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "c03_e01",
+    "strokeColor": "#FFFFFF",
+    "runs": [
+     {
+      "s": 9,
+      "e": 15,
+      "st": {
+       "color": "#C8102E"
+      }
+     }
+    ],
+    "o": {
+     "text": "첫 진입 장벽이\n제일 높아요",
+     "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2",
+     "size": 131,
+     "color": "#1F2A5C",
+     "x": 540,
+     "y": 305,
+     "runs": [
+      {
+       "s": 9,
+       "e": 15,
+       "st": {
+        "color": "#C8102E"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "text": "처음엔 증명할 게 너무 많거든요",
+    "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+    "size": 53,
+    "color": "#1F2A5C",
+    "stroke": 0,
+    "x": 540,
+    "y": 1201,
+    "lh": 1.35,
+    "role": "box",
+    "eid": "c03_e02",
+    "box": true,
+    "bc": "#FFFFFF",
+    "bk": "#1F2A5C",
+    "bw": 5,
+    "br": 0,
+    "o": {
+     "text": "처음엔 증명할 게 너무 많거든요",
+     "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+     "size": 53,
+     "color": "#1F2A5C",
+     "x": 540,
+     "y": 1201,
+     "runs": []
+    }
+   }
+  ],
+  "acct": "와와",
+  "ep": "품질시험/와와/편/02_첫입사/레퍼런스형",
+  "kind": "손카드",
+  "세트": ""
+ },
+ {
+  "id": "wawa02_c04",
+  "name": "4장",
+  "bg": "bg/wawa02_c04.jpg",
+  "w": 1080,
+  "h": 1440,
+  "layers": [
+   {
+    "text": "근데 신기한 게",
+    "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+    "size": 53,
+    "color": "#1F2A5C",
+    "stroke": 0,
+    "x": 540,
+    "y": 171,
+    "lh": 1.35,
+    "role": "box",
+    "eid": "c04_e01",
+    "box": true,
+    "bc": "#FFFFFF",
+    "bk": "#1F2A5C",
+    "bw": 5,
+    "br": 0,
+    "o": {
+     "text": "근데 신기한 게",
+     "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+     "size": 53,
+     "color": "#1F2A5C",
+     "x": 540,
+     "y": 171,
+     "runs": []
+    }
+   },
+   {
+    "text": "한 번 뚫으면\n다음은 쉬워요",
+    "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2",
+    "size": 129,
+    "color": "#1F2A5C",
+    "stroke": 16,
+    "x": 540,
+    "y": 362,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "c04_e02",
+    "strokeColor": "#FFFFFF",
+    "runs": [
+     {
+      "s": 8,
+      "e": 15,
+      "st": {
+       "color": "#C8102E"
+      }
+     }
+    ],
+    "o": {
+     "text": "한 번 뚫으면\n다음은 쉬워요",
+     "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2",
+     "size": 129,
+     "color": "#1F2A5C",
+     "x": 540,
+     "y": 362,
+     "runs": [
+      {
+       "s": 8,
+       "e": 15,
+       "st": {
+        "color": "#C8102E"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "acct": "와와",
+  "ep": "품질시험/와와/편/02_첫입사/레퍼런스형",
+  "kind": "손카드",
+  "세트": ""
+ },
+ {
+  "id": "wawa02_c05",
+  "name": "5장",
+  "bg": "bg/wawa02_c05.jpg",
+  "w": 1080,
+  "h": 1440,
+  "layers": [
+   {
+    "text": "뭐가 다르냐면요",
+    "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2",
+    "size": 107,
+    "color": "#1F2A5C",
+    "stroke": 0,
+    "x": 540,
+    "y": 215,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "c05_e01",
+    "o": {
+     "text": "뭐가 다르냐면요",
+     "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2",
+     "size": 107,
+     "color": "#1F2A5C",
+     "x": 540,
+     "y": 215,
+     "runs": []
+    }
+   },
+   {
+    "text": "첫 외국계",
+    "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+    "size": 48,
+    "color": "#FFFFFF",
+    "stroke": 0,
+    "x": 285,
+    "y": 326,
+    "lh": 1.2,
+    "role": "text",
+    "eid": "c05_e02",
+    "o": {
+     "text": "첫 외국계",
+     "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+     "size": 48,
+     "color": "#FFFFFF",
+     "x": 285,
+     "y": 326,
+     "runs": [
+      {
+       "s": 0,
+       "e": 5,
+       "st": {
+        "color": "#FFFFFF",
+        "size": 48,
+        "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "text": "경험부터\n증명해야 하고",
+    "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+    "size": 64,
+    "color": "#1F2A5C",
+    "stroke": 0,
+    "x": 285,
+    "y": 1140,
+    "lh": 1.3,
+    "role": "text",
+    "eid": "c05_e03",
+    "o": {
+     "text": "경험부터\n증명해야 하고",
+     "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+     "size": 64,
+     "color": "#1F2A5C",
+     "x": 285,
+     "y": 1140,
+     "runs": []
+    }
+   },
+   {
+    "text": "다음 외국계",
+    "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+    "size": 48,
+    "color": "#FFFFFF",
+    "stroke": 0,
+    "x": 795,
+    "y": 326,
+    "lh": 1.2,
+    "role": "text",
+    "eid": "c05_e04",
+    "o": {
+     "text": "다음 외국계",
+     "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+     "size": 48,
+     "color": "#FFFFFF",
+     "x": 795,
+     "y": 326,
+     "runs": [
+      {
+       "s": 0,
+       "e": 6,
+       "st": {
+        "color": "#FFFFFF",
+        "size": 48,
+        "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "text": "이미\n검증된 사람",
+    "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+    "size": 64,
+    "color": "#1F2A5C",
+    "stroke": 0,
+    "x": 795,
+    "y": 1140,
+    "lh": 1.3,
+    "role": "text",
+    "eid": "c05_e05",
+    "runs": [
+     {
+      "s": 3,
+      "e": 9,
+      "st": {
+       "color": "#C8102E"
+      }
+     }
+    ],
+    "o": {
+     "text": "이미\n검증된 사람",
+     "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+     "size": 64,
+     "color": "#1F2A5C",
+     "x": 795,
+     "y": 1140,
+     "runs": [
+      {
+       "s": 3,
+       "e": 9,
+       "st": {
+        "color": "#C8102E"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "acct": "와와",
+  "ep": "품질시험/와와/편/02_첫입사/레퍼런스형",
+  "kind": "손카드",
+  "세트": ""
+ },
+ {
+  "id": "wawa02_c06",
+  "name": "6장",
+  "bg": "bg/wawa02_c06.jpg",
+  "w": 1080,
+  "h": 1440,
+  "layers": [
+   {
+    "text": "그러니까",
+    "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+    "size": 53,
+    "color": "#1F2A5C",
+    "stroke": 0,
+    "x": 540,
+    "y": 146,
+    "lh": 1.35,
+    "role": "box",
+    "eid": "c06_e01",
+    "box": true,
+    "bc": "#FFFFFF",
+    "bk": "#1F2A5C",
+    "bw": 5,
+    "br": 0,
+    "o": {
+     "text": "그러니까",
+     "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+     "size": 53,
+     "color": "#1F2A5C",
+     "x": 540,
+     "y": 146,
+     "runs": []
+    }
+   },
+   {
+    "text": "첫 외국계는\n끝이 아니라 시작",
+    "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2",
+    "size": 115,
+    "color": "#1F2A5C",
+    "stroke": 16,
+    "x": 540,
+    "y": 334,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "c06_e02",
+    "strokeColor": "#FFFFFF",
+    "runs": [
+     {
+      "s": 7,
+      "e": 16,
+      "st": {
+       "color": "#C8102E"
+      }
+     }
+    ],
+    "o": {
+     "text": "첫 외국계는\n끝이 아니라 시작",
+     "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2",
+     "size": 115,
+     "color": "#1F2A5C",
+     "x": 540,
+     "y": 334,
+     "runs": [
+      {
+       "s": 7,
+       "e": 16,
+       "st": {
+        "color": "#C8102E"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "acct": "와와",
+  "ep": "품질시험/와와/편/02_첫입사/레퍼런스형",
+  "kind": "손카드",
+  "세트": ""
+ },
+ {
+  "id": "wawa02_c07",
+  "name": "7장",
+  "bg": "bg/wawa02_c07.jpg",
+  "w": 1080,
+  "h": 1440,
+  "layers": [
+   {
+    "text": "혼자 뚫기\n막막하죠?",
+    "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2",
+    "size": 142,
+    "color": "#1F2A5C",
+    "stroke": 16,
+    "x": 540,
+    "y": 296,
+    "lh": 1.14,
+    "role": "big",
+    "eid": "c07_e01",
+    "strokeColor": "#FFFFFF",
+    "runs": [
+     {
+      "s": 6,
+      "e": 11,
+      "st": {
+       "color": "#C8102E"
+      }
+     }
+    ],
+    "o": {
+     "text": "혼자 뚫기\n막막하죠?",
+     "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2",
+     "size": 142,
+     "color": "#1F2A5C",
+     "x": 540,
+     "y": 296,
+     "runs": [
+      {
+       "s": 6,
+       "e": 11,
+       "st": {
+        "color": "#C8102E"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "text": "댓글에 '첫입사' 남기면\n정리한 자료 보내드릴게요",
+    "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+    "size": 51,
+    "color": "#1F2A5C",
+    "stroke": 0,
+    "x": 540,
+    "y": 551,
+    "lh": 1.35,
+    "role": "box",
+    "eid": "c07_e02",
+    "box": true,
+    "bc": "#FBE7A1",
+    "bk": "#1F2A5C",
+    "bw": 5,
+    "br": 0,
+    "runs": [
+     {
+      "s": 4,
+      "e": 9,
+      "st": {
+       "color": "#C8102E"
+      }
+     }
+    ],
+    "o": {
+     "text": "댓글에 '첫입사' 남기면\n정리한 자료 보내드릴게요",
+     "font": "눈누:projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+     "size": 51,
+     "color": "#1F2A5C",
+     "x": 540,
+     "y": 551,
+     "runs": [
+      {
+       "s": 4,
+       "e": 9,
+       "st": {
+        "color": "#C8102E"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "acct": "와와",
+  "ep": "품질시험/와와/편/02_첫입사/레퍼런스형",
+  "kind": "손카드",
+  "세트": ""
+ }
+]
